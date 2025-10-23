@@ -166,7 +166,7 @@ public class Password_Generator_App extends JFrame {
         SwingUtilities.invokeLater(() -> {
             try {
                 // Set the look and feel of the UI
-                UIManager.setLookAndFeel("javax.swing.plaf.metal.MetalLookAndFeel");
+                UIManager.setLookAndFeel(UIManager.getInstalledLookAndFeels()[1].getClassName());
             } catch (Exception e) {
                 e.printStackTrace();
             }
